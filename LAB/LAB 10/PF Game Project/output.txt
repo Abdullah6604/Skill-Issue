@@ -1,0 +1,3 @@
+No. of letters are:32
+No.of spaces are : 7
+No.of full stops are :1
